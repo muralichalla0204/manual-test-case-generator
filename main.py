@@ -7,7 +7,7 @@ from generator.testcase_builder import write_workbook
 
 def main():
     print("=" * 60)
-    print(" WEBSITE-TO-AUTOMATION TEST CASE GENERATOR")
+    print(" WEBSITE-TO-GENERATE TEST CASESss ")
     print("=" * 60)
 
     raw_url = input(
